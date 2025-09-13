@@ -1,0 +1,53 @@
+# Dependencies
+node_modules/
+.pnp/
+.pnp.cjs
+
+# Build output
+build/
+dist/
+.next/
+out/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+
+# Testing
+coverage/
+.kiro
+# Caches
+.cache/
+.parcel-cache/
+.eslintcache
+.stylelintcache
+node_modules/
+dist/
+build/
+.env
+allfiles.txt
+allobjects.txt
+admin-dashboard.css
+admin-dashboard.html
+largest_objects.csv
+# Editor/OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Firebase/Hosting (keep config if needed)
+.firebase/
+
+# Misc
+.vercel/
+.netlify/
